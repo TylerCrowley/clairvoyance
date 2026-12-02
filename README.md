@@ -44,19 +44,19 @@ By combining common Git operations with visual explanations and educational mate
 ## Screenshots
 
 ### File Explorer
-![Clairvoyance File Editor](./src/assets/Editor.png)
+![Clairvoyance File Editor](./src/assets/screenshots/Editor.png)
 
 ### Repository Summary
-![Clairvoyance Repository Summary](./src/assets/Summary.png)
+![Clairvoyance Repository Summary](./src/assets/screenshots/Summary.png)
 
 ### Commit History
-![Clairvoyance Commit History](./src/assets/CommitGraph.png)
+![Clairvoyance Commit History](./src/assets/screenshots/CommitGraph.png)
 
 ### Repository Activity
-![Clairvoyance Repository Activity](./src/assets/Activity.png)
+![Clairvoyance Repository Activity](./src/assets/screenshots/Activity.png)
 
 ### Git Guide
-![Clairvoyance Git Guide](./src/assets/Guide.png)
+![Clairvoyance Git Guide](./src/assets/screenshots/Guide.png)
 
 ## Installation
 
